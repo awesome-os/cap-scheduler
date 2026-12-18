@@ -1,0 +1,12 @@
+# Release OCI layers for awesome-os/cap-scheduler (data-only, SHA-256 pinned)
+# Auto-maintained via SemVer-Triplet Algebra: 0.0.0-t26618e10.5117e38b.94c15edb.0
+abi=26618e10
+signature=5117e38b
+impl=94c15edb
+version=0.0.0-t26618e10.5117e38b.94c15edb.0
+release=https://github.com/awesome-os/cap-scheduler/releases/download/v0.0.0-t26618e10.5117e38b.94c15edb.0
+source_commit=0000000000000000000000000000000000000000
+win32_x86_64=b29ec3566fb6ea05c1ae4685cf24ae210a043cccb488911b4e9c5e24bb972e76
+linux_x86_64=b29ec3566fb6ea05c1ae4685cf24ae210a043cccb488911b4e9c5e24bb972e76
+linux_aarch64=b29ec3566fb6ea05c1ae4685cf24ae210a043cccb488911b4e9c5e24bb972e76
+darwin_arm64=b29ec3566fb6ea05c1ae4685cf24ae210a043cccb488911b4e9c5e24bb972e76

@@ -1,0 +1,15 @@
+{
+  "name": "@awesome-os/cap-scheduler",
+  "version": "0.0.0-t26618e10.5117e38b.94c15edb.0",
+  "type": "module",
+  "description": "Awesome-OS sched_ext (scx) BPF Scheduler & Sysctl Tuning Native Capability",
+  "exports": {
+    ".": "./src/index.mts",
+    "./capability": "./src/capability.mts"
+  },
+  "scripts": {
+    "test": "node --test tests/scheduler.test.mts",
+    "build:prebuilt": "node scripts/build-prebuilt.mts --pack"
+  },
+  "license": "Apache-2.0"
+}

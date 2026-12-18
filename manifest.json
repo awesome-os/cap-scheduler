@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.awesome-os.cap-scheduler",
+  "name": "Awesome-OS Scheduler Capability",
+  "version": "0.0.0-t26618e10.5117e38b.94c15edb.0",
+  "license": "Apache-2.0",
+  "author": "awesome-os",
+  "description": "sched_ext (scx) BPF scheduler profiles and sysctl tuning presets adapted for Awesome-OS workloads (Compositor Osmium 240Hz, Studio 3D/gaming, buildchain servers, and embedded ARM/RISC-V).",
+  "kinds": [
+    "service"
+  ],
+  "isolation": "section",
+  "osCaps": [
+    "PROACTOR_NATIVE_IO",
+    "PROCESS_JOB_TREE"
+  ],
+  "provides": [
+    "scheduler.list",
+    "scheduler.select",
+    "scheduler.sysctlProfile",
+    "scheduler.renderConfig"
+  ],
+  "requires": [],
+  "entryPoints": {
+    "main": "src/index.mts",
+    "capability": "src/capability.mts"
+  },
+  "prebuilt": "prebuilt/manifest",
+  "triplet": {
+    "abi": "26618e10",
+    "signature": "5117e38b",
+    "impl": "94c15edb"
+  }
+}
