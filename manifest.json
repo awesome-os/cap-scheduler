@@ -30,5 +30,9 @@
     "abi": "26618e10",
     "signature": "5117e38b",
     "impl": "94c15edb"
-  }
+  },
+  "zone": "runtime",
+  "plane": "core",
+  "specialize": false,
+  "defaultProfile": "x86_64-v3-b8g_v1@dispatch"
 }
